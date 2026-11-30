@@ -120,6 +120,17 @@ export const SHOWS = [
       "Saturday night at Tune Up under the Armory in Bozeman. Rock, blues, soul, and funk from 9 to 11.",
   },
   {
+    date: "2027-04-11",
+    label: "Sun April 11, 2027",
+    venue: "Bozeman Hot Springs",
+    city: "Four Corners, MT",
+    time: "7PM-10PM",
+    flyer: "/bozeman-hot-springs-logo.png",
+    maps: MAPS.hotSprings,
+    blurb:
+      "We play Sunday night at Bozeman Hot Springs. Rock, blues, soul, and funk from 7 to 10.",
+  },
+  {
     date: "2027-02-13",
     label: "Sat Feb 13, 2027",
     venue: "Big Sky Resort",
