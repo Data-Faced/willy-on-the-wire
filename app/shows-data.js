@@ -16,6 +16,7 @@ const MAPS = {
   taproom: "https://maps.google.com/?q=Bozeman+Taproom+Bozeman+MT",
   montanaJack: "https://maps.google.com/?q=Montana+Jack+52+Big+Sky+Resort+Rd+Big+Sky+MT",
   bigSkyResort: "https://maps.google.com/?q=Big+Sky+Resort+MT",
+  jump: "https://maps.google.com/?q=The+Jump+75770+Gallatin+Road+Gallatin+Gateway+MT",
 };
 
 const BIG_SKY_FLYER = "/big-sky-flyer-default.png";
@@ -162,6 +163,17 @@ export const SHOWS = [
     maps: MAPS.montanaJack,
     blurb:
       "We play Montana Jack at Big Sky Resort. Après sets of rock, blues, soul, and funk from 6 to 9 at the base of the mountain.",
+  },
+  {
+    date: "2027-01-08",
+    label: "Fri Jan 8, 2027",
+    venue: "The Jump",
+    city: "Gallatin Gateway, MT",
+    time: "7PM-10PM",
+    flyer: "/the-jump-flyer-light.png",
+    maps: MAPS.jump,
+    blurb:
+      "We play Friday night at The Jump in Gallatin Gateway. Rock, blues, soul, and funk from 7 to 10.",
   },
   {
     date: "2026-12-31",
