@@ -121,6 +121,17 @@ export const SHOWS = [
       "Saturday night at Tune Up under the Armory in Bozeman. Rock, blues, soul, and funk from 9 to 11.",
   },
   {
+    date: "2027-04-03",
+    label: "Sat April 3, 2027",
+    venue: "Tune Up",
+    city: "Bozeman, MT",
+    time: "6PM-8PM",
+    flyer: TUNE_UP_NAVY,
+    maps: MAPS.tuneUp,
+    blurb:
+      "Saturday early evening at Tune Up under the Armory in Bozeman. Rock, blues, soul, and funk from 6 to 8.",
+  },
+  {
     date: "2027-04-11",
     label: "Sun April 11, 2027",
     venue: "Bozeman Hot Springs",
